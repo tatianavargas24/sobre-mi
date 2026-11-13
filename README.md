@@ -45,3 +45,9 @@ Repositorio donde comparto mis objetivos académicos, personales y de programaci
 Proyecto donde desarrollo y documento una receta utilizando Markdown y Git.
 
 🔗 [Ver proyecto](https://github.com/tatianavargas24/mi-receta)
+
+## Mis hobbies
+
+- Escuchar música
+- Compartir con mi familia
+- Aprender programación
